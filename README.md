@@ -8,7 +8,7 @@
 **Street Hoops 3D** is a 1v1 half-court streetball game written in C++ using **OpenGL** and **GLUT/freeglut**. Every visual element—from the hardwood court and animated crowd to the players, hoop net, and LED ribbons—is generated procedurally using OpenGL primitives with **zero external textures, models, or audio files**.
 
 ---
-
+ 
 ## Table of Contents
 
 - [Features](#features)
